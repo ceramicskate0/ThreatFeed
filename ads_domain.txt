@@ -89,7 +89,6 @@ cdn-v6.amp-endpoint2.com
 cdn-v6.amp-endpoint3.com
 cdn-v4.amp-endpoint3.com
 example.org
-cloudflare-dns.com
 default.exp-tas.com
 www.youtube-nocookie.com
 sitereview.zscaler.com
@@ -265,7 +264,6 @@ e2c60.gcp.gvt2.com
 wns2-ch1p.wns.windows.com
 e2c12.gcp.gvt2.com
 e2c13.gcp.gvt2.com
-stickupcammini.devices.prod.rss.ring.amazon.dev
 adobe.tt.omtrdc.net
 cdn.cookielaw.org
 brunhild.challenges.cloudflare.com
@@ -416,7 +414,6 @@ braze-images.com
 sdk.iad-06.braze.com
 telemetry.paradox-interactive.com
 e2c20.gcp.gvt2.com
-proton.me
 alt5-mtalk.google.com
 idt-l6omp4-mx1ubxle.loc-en-us.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 pub-csm-usce-01-t.trouter.skype.com
@@ -509,8 +506,6 @@ nfflr-us.bidmachine.io
 adx.ads.vungle.com
 stage-mediate-events.applovin.com
 analytics.tiktok.com
-bzrcdn.openai.com
-bzr.openai.com
 cdn.taboola.com
 static.cloudflareinsights.com
 mc.yandex.ru
@@ -576,7 +571,6 @@ uct.service.usercentrics.eu
 consent-api.service.consent.usercentrics.eu
 api.eu.amplitude.com
 s0s7.api.amazonvideo.com
-apply.starbucks.com
 starbucks.eightfold.ai
 hnsharing-production.up.railway.app
 code.azureedge.net
