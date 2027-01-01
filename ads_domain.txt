@@ -1274,6 +1274,7 @@ www2-www2.bing.com.trafficmanager.net
 www4-www4.bing.com.trafficmanager.net
 www-www.bing.com.trafficmanager.net
 7ba3f64df98de730df38846b54ecfbdf7f61f80f.cws.conviva.com
+7ba3f64df98de730df38846b54ecfbdf7f61f80f.ipv6.cws.conviva.com
 www.google.cd
 www.google.com.vc
 www.google.bs
