@@ -345,7 +345,6 @@ connectivitycheck.gstatic.com
 alt4-mtalk.google.com
 settings-win.data.microsoft.com
 e2c2.gcp.gvt2.com
-api-global.netflix.com
 v10.events.data.microsoft.com
 rum.battle.net
 aae-sgsip001-17.asuscomm.com
