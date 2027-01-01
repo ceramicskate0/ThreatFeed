@@ -1321,3 +1321,7 @@ www.google.am
 www.google.com.mt
 www.google.com.sa
 www.google.cg
+www.tm.a.prd.aadg.trafficmanager.net
+my.microsoftpersonalcontent.com
+
+
